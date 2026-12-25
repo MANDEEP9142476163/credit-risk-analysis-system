@@ -1,0 +1,165 @@
+{
+  "n_rows": 1000,
+  "overall_bad_credit_count": 300,
+  "overall_good_credit_count": 700,
+  "overall_bad_credit_rate_pct": 30.0,
+  "age_stats_by_risk": {
+    "Good Credit": {
+      "mean": 36.22,
+      "median": 34.0,
+      "std": 11.38
+    },
+    "Bad Credit": {
+      "mean": 33.96,
+      "median": 31.0,
+      "std": 11.22
+    }
+  },
+  "credit_amount_stats_by_risk": {
+    "Good Credit": {
+      "mean": 2985.46,
+      "median": 2244.0,
+      "min": 250,
+      "max": 15857
+    },
+    "Bad Credit": {
+      "mean": 3938.13,
+      "median": 2574.5,
+      "min": 433,
+      "max": 18424
+    }
+  },
+  "employment_duration_risk": [
+    {
+      "employment_duration": "Unemployed",
+      "total": 62,
+      "bad_count": 23,
+      "bad_rate_pct": 37.1
+    },
+    {
+      "employment_duration": "< 1 Year",
+      "total": 172,
+      "bad_count": 70,
+      "bad_rate_pct": 40.7
+    },
+    {
+      "employment_duration": "1 to < 4 Years",
+      "total": 339,
+      "bad_count": 104,
+      "bad_rate_pct": 30.68
+    },
+    {
+      "employment_duration": "4 to < 7 Years",
+      "total": 174,
+      "bad_count": 39,
+      "bad_rate_pct": 22.41
+    },
+    {
+      "employment_duration": ">= 7 Years",
+      "total": 253,
+      "bad_count": 64,
+      "bad_rate_pct": 25.3
+    }
+  ],
+  "housing_risk": [
+    {
+      "housing": "Rent",
+      "total": 179,
+      "bad_count": 70,
+      "bad_rate_pct": 39.11
+    },
+    {
+      "housing": "Own",
+      "total": 713,
+      "bad_count": 186,
+      "bad_rate_pct": 26.09
+    },
+    {
+      "housing": "For Free",
+      "total": 108,
+      "bad_count": 44,
+      "bad_rate_pct": 40.74
+    }
+  ],
+  "purpose_risk": [
+    {
+      "purpose": "Education",
+      "total": 50,
+      "bad_count": 22,
+      "bad_rate_pct": 44.0
+    },
+    {
+      "purpose": "Others",
+      "total": 12,
+      "bad_count": 5,
+      "bad_rate_pct": 41.67
+    },
+    {
+      "purpose": "Car (New)",
+      "total": 234,
+      "bad_count": 89,
+      "bad_rate_pct": 38.03
+    },
+    {
+      "purpose": "Repairs",
+      "total": 22,
+      "bad_count": 8,
+      "bad_rate_pct": 36.36
+    },
+    {
+      "purpose": "Business",
+      "total": 97,
+      "bad_count": 34,
+      "bad_rate_pct": 35.05
+    },
+    {
+      "purpose": "Domestic Appliances",
+      "total": 12,
+      "bad_count": 4,
+      "bad_rate_pct": 33.33
+    },
+    {
+      "purpose": "Furniture / Equipment",
+      "total": 181,
+      "bad_count": 58,
+      "bad_rate_pct": 32.04
+    },
+    {
+      "purpose": "Radio / Television",
+      "total": 280,
+      "bad_count": 62,
+      "bad_rate_pct": 22.14
+    },
+    {
+      "purpose": "Car (Used)",
+      "total": 103,
+      "bad_count": 17,
+      "bad_rate_pct": 16.5
+    },
+    {
+      "purpose": "Retraining",
+      "total": 9,
+      "bad_count": 1,
+      "bad_rate_pct": 11.11
+    }
+  ],
+  "target_correlations": {
+    "duration_months": 0.2149,
+    "credit_amount": 0.1547,
+    "installment_rate_pct": 0.0724,
+    "residence_since_years": 0.003,
+    "age_years": -0.0911,
+    "existing_credits_count": -0.0457,
+    "num_dependents": -0.003
+  },
+  "charts_saved": {
+    "credit_risk_distribution": "reports/eda/01_credit_risk_distribution.png",
+    "age_distribution": "reports/eda/02_age_distribution.png",
+    "credit_amount_distribution": "reports/eda/03_credit_amount_distribution.png",
+    "employment_duration_analysis": "reports/eda/04_employment_duration_analysis.png",
+    "housing_category_analysis": "reports/eda/05_housing_category_analysis.png",
+    "purpose_of_credit_analysis": "reports/eda/06_purpose_of_credit_analysis.png",
+    "risk_across_customer_groups": "reports/eda/07_risk_across_customer_groups.png",
+    "numerical_correlation_heatmap": "reports/eda/08_numerical_correlation_heatmap.png"
+  }
+}

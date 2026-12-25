@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,cv_f1_mean,test_accuracy,test_precision_bad,test_recall_bad,test_f1_bad,test_roc_auc,uci_cost_score,tn,fp,fn,tp
+Random Forest,0.7952,0.0424,0.6045,0.73,0.5375,0.7167,0.6143,0.7962,122,103,37,17,43
+Logistic Regression,0.7687,0.053,0.5696,0.75,0.5581,0.8,0.6575,0.8058,98,102,38,12,48
+Decision Tree,0.7025,0.0528,0.5497,0.59,0.383,0.6,0.4675,0.6267,178,82,58,24,36

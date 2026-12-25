@@ -1,0 +1,24 @@
+# Credit Risk Analysis System - Python Dependencies
+# Tested in local venv with Python 3.15.2 (versions reflect installed packages)
+
+# Web Application & UI
+streamlit>=1.69.0
+
+# Data Manipulation & Numerical Computing
+pandas>=3.1.2
+numpy>=2.5.5
+
+# Machine Learning & Model Persistence
+scikit-learn>=1.10.0
+joblib>=1.6.0
+
+# Data Visualization
+matplotlib>=3.11.2
+seaborn>=0.13.2
+plotly>=7.3.0
+
+# Dataset Retrieval (UCI Machine Learning Repository)
+ucimlrepo>=0.0.7
+
+# Testing (install into venv before running pytest suite)
+pytest>=8.0.0

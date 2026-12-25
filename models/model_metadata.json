@@ -1,0 +1,167 @@
+{
+  "model_name": "Random Forest",
+  "model_file": "credit_risk_model.joblib",
+  "saved_at_utc": "2026-12-25T13:59:34.972658+00:00",
+  "selection_criterion": "Highest 5-fold Stratified CV ROC-AUC on training set (tie-broken by CV F1-score); held-out test set untouched during selection.",
+  "decision_threshold": 0.5,
+  "random_state": 42,
+  "dataset_uci_id": 144,
+  "n_samples_total": 1000,
+  "n_train": 800,
+  "n_test": 200,
+  "n_features_raw": 20,
+  "n_features_transformed": 61,
+  "class_mapping": {
+    "original_1": "0 (Good Credit / Low Risk)",
+    "original_2": "1 (Bad Credit / High Risk \u2014 positive class)"
+  },
+  "cv_metrics": {
+    "roc_auc_mean": 0.7952,
+    "roc_auc_std": 0.0424,
+    "f1_mean": 0.6045,
+    "f1_std": 0.046,
+    "recall_mean": 0.7125,
+    "precision_mean": 0.5255,
+    "accuracy_mean": 0.7213
+  },
+  "test_metrics": {
+    "accuracy": 0.73,
+    "precision": 0.5375,
+    "recall": 0.7167,
+    "f1_score": 0.6143,
+    "roc_auc": 0.7962,
+    "uci_cost_score": 122,
+    "tn": 103,
+    "fp": 37,
+    "fn": 17,
+    "tp": 43
+  },
+  "confusion_matrix": [
+    [
+      103,
+      37
+    ],
+    [
+      17,
+      43
+    ]
+  ],
+  "hyperparameters": {
+    "bootstrap": true,
+    "categorical_features": null,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 4,
+    "min_samples_split": 10,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "top_features": [
+    {
+      "feature": "checking_status_A14",
+      "importance": 0.12332,
+      "signed_value": 0.12332,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "duration_months",
+      "importance": 0.0944,
+      "signed_value": 0.0944,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "credit_amount",
+      "importance": 0.08462,
+      "signed_value": 0.08462,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "age_years",
+      "importance": 0.06138,
+      "signed_value": 0.06138,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "checking_status_A11",
+      "importance": 0.05898,
+      "signed_value": 0.05898,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "credit_history_A34",
+      "importance": 0.03788,
+      "signed_value": 0.03788,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "savings_status_A61",
+      "importance": 0.02972,
+      "signed_value": 0.02972,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "installment_rate_pct",
+      "importance": 0.02825,
+      "signed_value": 0.02825,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "checking_status_A12",
+      "importance": 0.02445,
+      "signed_value": 0.02445,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "residence_since_years",
+      "importance": 0.02387,
+      "signed_value": 0.02387,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "savings_status_A65",
+      "importance": 0.02246,
+      "signed_value": 0.02246,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "other_payment_plans_A141",
+      "importance": 0.02109,
+      "signed_value": 0.02109,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "property_magnitude_A121",
+      "importance": 0.02087,
+      "signed_value": 0.02087,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "employment_duration_A72",
+      "importance": 0.01941,
+      "signed_value": 0.01941,
+      "type": "gini_importance"
+    },
+    {
+      "feature": "other_payment_plans_A143",
+      "importance": 0.01889,
+      "signed_value": 0.01889,
+      "type": "gini_importance"
+    }
+  ],
+  "cost_matrix": {
+    "false_positive_cost": 1,
+    "false_negative_cost": 5
+  }
+}

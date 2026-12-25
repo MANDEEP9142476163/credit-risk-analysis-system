@@ -1,0 +1,270 @@
+/* Credit Risk Analysis System — Premium Navy, White & Cyan Banking Analytics Theme */
+
+:root {
+    --bg-primary: #08101E;
+    --bg-card: #0F1B30;
+    --bg-card-hover: #14233C;
+    --border-subtle: #1E3354;
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+    --accent-blue: #2563EB;
+    --accent-cyan: #06B6D4;
+    --accent-cyan-light: #22D3EE;
+    --status-good: #10B981;
+    --status-medium: #F59E0B;
+    --status-high: #EF4444;
+}
+
+/* Global app background & container spacing */
+.stApp {
+    background: radial-gradient(circle at 12% 0%, #0E1F3B 0%, #08101E 48%, #060C17 100%);
+    color: var(--text-primary);
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1400px;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0A1426 0%, #070E1A 100%);
+    border-right: 1px solid var(--border-subtle);
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"] {
+    border-radius: 10px;
+    margin: 2px 6px;
+    padding: 0.45rem 0.75rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="page"] {
+    background: linear-gradient(90deg, rgba(6, 182, 212, 0.20) 0%, rgba(37, 99, 235, 0.14) 100%);
+    border-left: 3px solid var(--accent-cyan);
+    color: var(--text-primary);
+}
+
+/* Sidebar brand block */
+.sidebar-brand {
+    padding: 0.9rem 0.85rem;
+    margin-bottom: 0.75rem;
+    background: linear-gradient(135deg, #10203A 0%, #0B1628 100%);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+}
+.sidebar-brand-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.02em;
+    margin: 0;
+}
+.sidebar-brand-sub {
+    font-size: 0.74rem;
+    color: var(--accent-cyan-light);
+    margin: 0.18rem 0 0 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Hero / page header banner */
+.page-hero {
+    background: linear-gradient(135deg, #10213D 0%, #0C182D 65%, #0A253A 100%);
+    border: 1px solid #1E3A5F;
+    border-radius: 16px;
+    padding: 1.35rem 1.65rem;
+    margin-bottom: 1.35rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+.page-hero-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent-cyan-light);
+    margin-bottom: 0.35rem;
+}
+.page-hero-title {
+    font-size: 1.72rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.3rem 0;
+    line-height: 1.2;
+}
+.page-hero-subtitle {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 850px;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: linear-gradient(160deg, #111F38 0%, #0C1628 100%);
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--accent-cyan);
+    border-radius: 14px;
+    padding: 1.05rem 1.15rem;
+    height: 100%;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.20);
+}
+.kpi-card.accent-blue { border-top-color: var(--accent-blue); }
+.kpi-card.accent-good { border-top-color: var(--status-good); }
+.kpi-card.accent-high { border-top-color: var(--status-high); }
+.kpi-card.accent-medium { border-top-color: var(--status-medium); }
+.kpi-card.accent-cyan { border-top-color: var(--accent-cyan); }
+
+.kpi-label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 0.45rem;
+}
+.kpi-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.15;
+    margin-bottom: 0.3rem;
+}
+.kpi-delta {
+    font-size: 0.80rem;
+    color: var(--text-secondary);
+}
+
+/* Section container card */
+.surface-card {
+    background: #0F1B30;
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 1rem;
+}
+.surface-card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 0.65rem 0;
+}
+
+/* Decision & Risk Badges */
+.risk-badge {
+    display: inline-block;
+    padding: 0.28rem 0.78rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+.badge-low {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.45);
+}
+.badge-medium {
+    background: rgba(245, 158, 11, 0.16);
+    color: #FBBF24;
+    border: 1px solid rgba(245, 158, 11, 0.45);
+}
+.badge-high {
+    background: rgba(239, 68, 68, 0.16);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+/* Recommendation banner */
+.rec-banner {
+    border-radius: 14px;
+    padding: 1.2rem 1.35rem;
+    border: 1px solid var(--border-subtle);
+    background: #0F1B30;
+    margin-bottom: 1rem;
+}
+.rec-banner.low { border-left: 5px solid #10B981; }
+.rec-banner.medium { border-left: 5px solid #F59E0B; }
+.rec-banner.high { border-left: 5px solid #EF4444; }
+.rec-title {
+    font-size: 1.32rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0.4rem 0 0.35rem 0;
+}
+.rec-text {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Disclaimer box */
+.disclaimer-box {
+    background: rgba(37, 99, 235, 0.09);
+    border: 1px solid rgba(6, 182, 212, 0.32);
+    border-left: 4px solid var(--accent-cyan);
+    border-radius: 10px;
+    padding: 0.78rem 1rem;
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    margin-top: 1rem;
+}
+
+/* Workflow step pills */
+.workflow-step {
+    background: #0F1B30;
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--accent-blue);
+    border-radius: 12px;
+    padding: 0.95rem 1rem;
+    height: 100%;
+}
+.workflow-step-num {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--accent-cyan-light);
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    margin-bottom: 0.25rem;
+}
+.workflow-step-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+}
+.workflow-step-desc {
+    font-size: 0.83rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
+}
+
+/* Primary buttons */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #2563EB 0%, #06B6D4 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.58rem 1.2rem;
+}
+.stButton > button[kind="primary"]:hover {
+    filter: brightness(1.08);
+}
+
+/* Clean dataframe border */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .page-hero { padding: 1rem 1.1rem; }
+    .page-hero-title { font-size: 1.38rem; }
+    .kpi-value { font-size: 1.42rem; }
+}

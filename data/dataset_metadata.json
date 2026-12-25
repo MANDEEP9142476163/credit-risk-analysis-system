@@ -1,0 +1,11 @@
+{
+  "name": "Statlog (German Credit Data)",
+  "uci_id": 144,
+  "num_instances": 1000,
+  "num_features": 20,
+  "has_missing_values": "no",
+  "data_url": "https://archive.ics.uci.edu/static/public/144/data.csv",
+  "fetched_at_utc": "2026-12-25T13:58:35.766438+00:00",
+  "ssl_mode": "system_ca_store",
+  "source": "ucimlrepo"
+}

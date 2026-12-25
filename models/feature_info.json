@@ -1,0 +1,558 @@
+{
+  "all_features": [
+    "checking_status",
+    "duration_months",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment_duration",
+    "installment_rate_pct",
+    "personal_status_sex",
+    "other_parties",
+    "residence_since_years",
+    "property_magnitude",
+    "age_years",
+    "other_payment_plans",
+    "housing",
+    "existing_credits_count",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "numerical_features": [
+    "duration_months",
+    "credit_amount",
+    "installment_rate_pct",
+    "residence_since_years",
+    "age_years",
+    "existing_credits_count",
+    "num_dependents"
+  ],
+  "categorical_features": [
+    "checking_status",
+    "credit_history",
+    "purpose",
+    "savings_status",
+    "employment_duration",
+    "personal_status_sex",
+    "other_parties",
+    "property_magnitude",
+    "other_payment_plans",
+    "housing",
+    "job",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "raw_to_clean_columns": {
+    "Attribute1": "checking_status",
+    "Attribute2": "duration_months",
+    "Attribute3": "credit_history",
+    "Attribute4": "purpose",
+    "Attribute5": "credit_amount",
+    "Attribute6": "savings_status",
+    "Attribute7": "employment_duration",
+    "Attribute8": "installment_rate_pct",
+    "Attribute9": "personal_status_sex",
+    "Attribute10": "other_parties",
+    "Attribute11": "residence_since_years",
+    "Attribute12": "property_magnitude",
+    "Attribute13": "age_years",
+    "Attribute14": "other_payment_plans",
+    "Attribute15": "housing",
+    "Attribute16": "existing_credits_count",
+    "Attribute17": "job",
+    "Attribute18": "num_dependents",
+    "Attribute19": "own_telephone",
+    "Attribute20": "foreign_worker",
+    "class": "credit_risk"
+  },
+  "feature_display_names": {
+    "checking_status": "Checking Account Status",
+    "duration_months": "Loan Duration (Months)",
+    "credit_history": "Credit History",
+    "purpose": "Purpose of Credit",
+    "credit_amount": "Credit Amount (DM)",
+    "savings_status": "Savings Account / Bonds",
+    "employment_duration": "Present Employment Duration",
+    "installment_rate_pct": "Installment Rate (% Disposable Income)",
+    "personal_status_sex": "Personal Status & Sex",
+    "other_parties": "Other Debtors / Guarantors",
+    "residence_since_years": "Present Residence Since (1\u20134 Scale)",
+    "property_magnitude": "Property Type",
+    "age_years": "Age (Years)",
+    "other_payment_plans": "Other Installment Plans",
+    "housing": "Housing Category",
+    "existing_credits_count": "Existing Credits at This Bank",
+    "job": "Job / Skill Level",
+    "num_dependents": "People Liable for Maintenance",
+    "own_telephone": "Registered Telephone",
+    "foreign_worker": "Foreign Worker",
+    "credit_risk": "Credit Risk (1 = Bad / High Risk)"
+  },
+  "category_code_labels": {
+    "checking_status": {
+      "A11": "< 0 DM",
+      "A12": "0 to < 200 DM",
+      "A13": ">= 200 DM / Salary Assignment",
+      "A14": "No Checking Account"
+    },
+    "credit_history": {
+      "A30": "No Credits / All Paid Duly",
+      "A31": "All Credits at Bank Paid Duly",
+      "A32": "Existing Credits Paid Duly",
+      "A33": "Past Payment Delay",
+      "A34": "Critical Account / Other Credits"
+    },
+    "purpose": {
+      "A40": "Car (New)",
+      "A41": "Car (Used)",
+      "A42": "Furniture / Equipment",
+      "A43": "Radio / Television",
+      "A44": "Domestic Appliances",
+      "A45": "Repairs",
+      "A46": "Education",
+      "A47": "Vacation",
+      "A48": "Retraining",
+      "A49": "Business",
+      "A410": "Others"
+    },
+    "savings_status": {
+      "A61": "< 100 DM",
+      "A62": "100 to < 500 DM",
+      "A63": "500 to < 1000 DM",
+      "A64": ">= 1000 DM",
+      "A65": "Unknown / No Savings"
+    },
+    "employment_duration": {
+      "A71": "Unemployed",
+      "A72": "< 1 Year",
+      "A73": "1 to < 4 Years",
+      "A74": "4 to < 7 Years",
+      "A75": ">= 7 Years"
+    },
+    "personal_status_sex": {
+      "A91": "Male: Divorced/Separated",
+      "A92": "Female: Divorced/Separated/Married",
+      "A93": "Male: Single",
+      "A94": "Male: Married/Widowed",
+      "A95": "Female: Single"
+    },
+    "other_parties": {
+      "A101": "None",
+      "A102": "Co-Applicant",
+      "A103": "Guarantor"
+    },
+    "property_magnitude": {
+      "A121": "Real Estate",
+      "A122": "Building Society / Life Insurance",
+      "A123": "Car or Other",
+      "A124": "Unknown / No Property"
+    },
+    "other_payment_plans": {
+      "A141": "Bank",
+      "A142": "Stores",
+      "A143": "None"
+    },
+    "housing": {
+      "A151": "Rent",
+      "A152": "Own",
+      "A153": "For Free"
+    },
+    "job": {
+      "A171": "Unemployed / Unskilled Non-Resident",
+      "A172": "Unskilled Resident",
+      "A173": "Skilled Employee / Official",
+      "A174": "Management / Self-Employed / Highly Qualified"
+    },
+    "own_telephone": {
+      "A191": "None",
+      "A192": "Yes (Customer's Name)"
+    },
+    "foreign_worker": {
+      "A201": "Yes",
+      "A202": "No"
+    }
+  },
+  "categorical_options": {
+    "checking_status": [
+      {
+        "code": "A11",
+        "label": "< 0 DM"
+      },
+      {
+        "code": "A12",
+        "label": "0 to < 200 DM"
+      },
+      {
+        "code": "A13",
+        "label": ">= 200 DM / Salary Assignment"
+      },
+      {
+        "code": "A14",
+        "label": "No Checking Account"
+      }
+    ],
+    "credit_history": [
+      {
+        "code": "A30",
+        "label": "No Credits / All Paid Duly"
+      },
+      {
+        "code": "A31",
+        "label": "All Credits at Bank Paid Duly"
+      },
+      {
+        "code": "A32",
+        "label": "Existing Credits Paid Duly"
+      },
+      {
+        "code": "A33",
+        "label": "Past Payment Delay"
+      },
+      {
+        "code": "A34",
+        "label": "Critical Account / Other Credits"
+      }
+    ],
+    "purpose": [
+      {
+        "code": "A40",
+        "label": "Car (New)"
+      },
+      {
+        "code": "A41",
+        "label": "Car (Used)"
+      },
+      {
+        "code": "A410",
+        "label": "Others"
+      },
+      {
+        "code": "A42",
+        "label": "Furniture / Equipment"
+      },
+      {
+        "code": "A43",
+        "label": "Radio / Television"
+      },
+      {
+        "code": "A44",
+        "label": "Domestic Appliances"
+      },
+      {
+        "code": "A45",
+        "label": "Repairs"
+      },
+      {
+        "code": "A46",
+        "label": "Education"
+      },
+      {
+        "code": "A48",
+        "label": "Retraining"
+      },
+      {
+        "code": "A49",
+        "label": "Business"
+      }
+    ],
+    "savings_status": [
+      {
+        "code": "A61",
+        "label": "< 100 DM"
+      },
+      {
+        "code": "A62",
+        "label": "100 to < 500 DM"
+      },
+      {
+        "code": "A63",
+        "label": "500 to < 1000 DM"
+      },
+      {
+        "code": "A64",
+        "label": ">= 1000 DM"
+      },
+      {
+        "code": "A65",
+        "label": "Unknown / No Savings"
+      }
+    ],
+    "employment_duration": [
+      {
+        "code": "A71",
+        "label": "Unemployed"
+      },
+      {
+        "code": "A72",
+        "label": "< 1 Year"
+      },
+      {
+        "code": "A73",
+        "label": "1 to < 4 Years"
+      },
+      {
+        "code": "A74",
+        "label": "4 to < 7 Years"
+      },
+      {
+        "code": "A75",
+        "label": ">= 7 Years"
+      }
+    ],
+    "personal_status_sex": [
+      {
+        "code": "A91",
+        "label": "Male: Divorced/Separated"
+      },
+      {
+        "code": "A92",
+        "label": "Female: Divorced/Separated/Married"
+      },
+      {
+        "code": "A93",
+        "label": "Male: Single"
+      },
+      {
+        "code": "A94",
+        "label": "Male: Married/Widowed"
+      }
+    ],
+    "other_parties": [
+      {
+        "code": "A101",
+        "label": "None"
+      },
+      {
+        "code": "A102",
+        "label": "Co-Applicant"
+      },
+      {
+        "code": "A103",
+        "label": "Guarantor"
+      }
+    ],
+    "property_magnitude": [
+      {
+        "code": "A121",
+        "label": "Real Estate"
+      },
+      {
+        "code": "A122",
+        "label": "Building Society / Life Insurance"
+      },
+      {
+        "code": "A123",
+        "label": "Car or Other"
+      },
+      {
+        "code": "A124",
+        "label": "Unknown / No Property"
+      }
+    ],
+    "other_payment_plans": [
+      {
+        "code": "A141",
+        "label": "Bank"
+      },
+      {
+        "code": "A142",
+        "label": "Stores"
+      },
+      {
+        "code": "A143",
+        "label": "None"
+      }
+    ],
+    "housing": [
+      {
+        "code": "A151",
+        "label": "Rent"
+      },
+      {
+        "code": "A152",
+        "label": "Own"
+      },
+      {
+        "code": "A153",
+        "label": "For Free"
+      }
+    ],
+    "job": [
+      {
+        "code": "A171",
+        "label": "Unemployed / Unskilled Non-Resident"
+      },
+      {
+        "code": "A172",
+        "label": "Unskilled Resident"
+      },
+      {
+        "code": "A173",
+        "label": "Skilled Employee / Official"
+      },
+      {
+        "code": "A174",
+        "label": "Management / Self-Employed / Highly Qualified"
+      }
+    ],
+    "own_telephone": [
+      {
+        "code": "A191",
+        "label": "None"
+      },
+      {
+        "code": "A192",
+        "label": "Yes (Customer's Name)"
+      }
+    ],
+    "foreign_worker": [
+      {
+        "code": "A201",
+        "label": "Yes"
+      },
+      {
+        "code": "A202",
+        "label": "No"
+      }
+    ]
+  },
+  "numeric_stats": {
+    "duration_months": {
+      "min": 4,
+      "max": 72,
+      "median": 18.0,
+      "mean": 20.9,
+      "p05": 6.0,
+      "p95": 48.0
+    },
+    "credit_amount": {
+      "min": 250,
+      "max": 18424,
+      "median": 2319.5,
+      "mean": 3271.26,
+      "p05": 708.95,
+      "p95": 9162.699999999995
+    },
+    "installment_rate_pct": {
+      "min": 1,
+      "max": 4,
+      "median": 3.0,
+      "mean": 2.97,
+      "p05": 1.0,
+      "p95": 4.0
+    },
+    "residence_since_years": {
+      "min": 1,
+      "max": 4,
+      "median": 3.0,
+      "mean": 2.85,
+      "p05": 1.0,
+      "p95": 4.0
+    },
+    "age_years": {
+      "min": 19,
+      "max": 75,
+      "median": 33.0,
+      "mean": 35.55,
+      "p05": 22.0,
+      "p95": 60.0
+    },
+    "existing_credits_count": {
+      "min": 1,
+      "max": 4,
+      "median": 1.0,
+      "mean": 1.41,
+      "p05": 1.0,
+      "p95": 2.0
+    },
+    "num_dependents": {
+      "min": 1,
+      "max": 2,
+      "median": 1.0,
+      "mean": 1.16,
+      "p05": 1.0,
+      "p95": 2.0
+    }
+  },
+  "transformed_feature_count": 61,
+  "transformed_feature_names": [
+    "duration_months",
+    "credit_amount",
+    "installment_rate_pct",
+    "residence_since_years",
+    "age_years",
+    "existing_credits_count",
+    "num_dependents",
+    "checking_status_A11",
+    "checking_status_A12",
+    "checking_status_A13",
+    "checking_status_A14",
+    "credit_history_A30",
+    "credit_history_A31",
+    "credit_history_A32",
+    "credit_history_A33",
+    "credit_history_A34",
+    "purpose_A40",
+    "purpose_A41",
+    "purpose_A410",
+    "purpose_A42",
+    "purpose_A43",
+    "purpose_A44",
+    "purpose_A45",
+    "purpose_A46",
+    "purpose_A48",
+    "purpose_A49",
+    "savings_status_A61",
+    "savings_status_A62",
+    "savings_status_A63",
+    "savings_status_A64",
+    "savings_status_A65",
+    "employment_duration_A71",
+    "employment_duration_A72",
+    "employment_duration_A73",
+    "employment_duration_A74",
+    "employment_duration_A75",
+    "personal_status_sex_A91",
+    "personal_status_sex_A92",
+    "personal_status_sex_A93",
+    "personal_status_sex_A94",
+    "other_parties_A101",
+    "other_parties_A102",
+    "other_parties_A103",
+    "property_magnitude_A121",
+    "property_magnitude_A122",
+    "property_magnitude_A123",
+    "property_magnitude_A124",
+    "other_payment_plans_A141",
+    "other_payment_plans_A142",
+    "other_payment_plans_A143",
+    "housing_A151",
+    "housing_A152",
+    "housing_A153",
+    "job_A171",
+    "job_A172",
+    "job_A173",
+    "job_A174",
+    "own_telephone_A191",
+    "own_telephone_A192",
+    "foreign_worker_A201",
+    "foreign_worker_A202"
+  ],
+  "target": {
+    "raw_column": "class",
+    "clean_column": "credit_risk",
+    "mapping_raw_to_binary": {
+      "1": 0,
+      "2": 1
+    },
+    "binary_labels": {
+      "0": "Good Credit (Low Risk)",
+      "1": "Bad Credit (High Risk)"
+    },
+    "positive_class": 1,
+    "positive_class_meaning": "Bad Credit (High Risk)"
+  }
+}
